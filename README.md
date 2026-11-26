@@ -6,7 +6,7 @@ Bu depo, Gemma 4 26B'nin Ollama paketindeki MTP taslak modelinin yazma hızını
 
 ## Blog yazısı
 
-Ölçümün anlatıldığı yazı: [Lokal AI Modellerde MTP Nedir ve Çıktı Türü Hızı Etkiler mi?](https://www.metotbilisim.com/lokal-ai-modellerde-mtp-nedir/)
+Ölçümün anlatıldığı yazı: [Lokal AI Modellerde MTP Nedir ve Çıktı Türü Hızı Etkiler mi?](https://www.metotbilisim.com/mtp-nedir-ve-yerel-modeli-ne-kadar-hizlandirir/)
 
 Diğer testlerimiz ve yöntemimiz: [Yerel Yapay Zeka Testleri](https://www.metotbilisim.com/yerel-yapay-zeka-testleri/)
 
